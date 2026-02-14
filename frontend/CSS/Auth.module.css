@@ -1,0 +1,89 @@
+/* Auth.module.css */
+
+.page {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #0d0d0d, #1e1e30);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 2.5rem;
+  background-color: #181818;
+  border-radius: 1rem;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+  color: white;
+}
+
+.heading {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  background: linear-gradient(to right, #3b82f6, #ef4444);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.input {
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  background: #2d2d2d;
+  color: white;
+  font-size: 1rem;
+  transition: border 0.2s;
+}
+
+.input:focus {
+  outline: none;
+  border: 2px solid #3b82f6;
+}
+
+.error {
+  color: #ef4444;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.button {
+  background: #3b82f6;
+  color: white;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.button:hover {
+  background: #2563eb;
+}
+
+.passwordField {
+  position: relative;
+}
+
+.toggleButton {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  color: #ccc;
+  border: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
